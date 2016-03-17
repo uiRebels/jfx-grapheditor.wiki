@@ -10,4 +10,4 @@ Current thoughts on implementing an MVVM architecture for the editor:
 
 ![](http://i.imgur.com/vGxKyvq.jpg)
 
-The rationale behind using Tinkerpop/Gremlin for the backing graph model is to facilitate the use of a variety of GraphDBs for persistence and implementation.
+The rationale behind using Tinkerpop/Gremlin for the backing graph model is to facilitate the use of a variety of GraphDBs that adhere to the Tinkerpop standard for persistence and implementation.
